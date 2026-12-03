@@ -22,11 +22,11 @@ const CAPITULOS = [
 ];
 
 const DELICIAS = [
-  { img: "/img/cappuccino.jpg", alt: "Cappuccino em xícara com pires", nome: "Cappuccino Delícia", preco: "R$ 18,19", txt: "100 ml com calda de chocolate, chantilly e raspas de chocolate." },
-  { img: "/img/tricolor.jpg", alt: "Café com leite em xícara azul", nome: "Café Tricolor", preco: "R$ 18,73", txt: "100 ml com leite condensado, chantilly, raspas de chocolate e canela." },
-  { img: "/img/cha.jpg", alt: "Xícara de chá com flores sobre a mesa", nome: "Chá quente", preco: "R$ 17,12", txt: "150 ml, servido na louça da casa. Sabores conforme disponibilidade." },
-  { img: "/img/carrot.jpg", alt: "Fatia de bolo de cenoura com cobertura", nome: "Carrotcake", preco: "do dia", txt: "Bolo de cenoura americano com nozes, especiarias e cobertura de cream cheese frosting." },
-  { img: "/img/cupcakes.jpg", alt: "Cupcakes com cobertura rosa e cereja", nome: "Cupcakes", preco: "do dia", txt: "O doce que começou na barraquinha continua na vitrine, ao lado de empadas douradas e coxinhas." },
+  { img: "/CasinhaRosa/img/cappuccino.jpg", alt: "Cappuccino em xícara com pires", nome: "Cappuccino Delícia", preco: "R$ 18,19", txt: "100 ml com calda de chocolate, chantilly e raspas de chocolate." },
+  { img: "/CasinhaRosa/img/tricolor.jpg", alt: "Café com leite em xícara azul", nome: "Café Tricolor", preco: "R$ 18,73", txt: "100 ml com leite condensado, chantilly, raspas de chocolate e canela." },
+  { img: "/CasinhaRosa/img/cha.jpg", alt: "Xícara de chá com flores sobre a mesa", nome: "Chá quente", preco: "R$ 17,12", txt: "150 ml, servido na louça da casa. Sabores conforme disponibilidade." },
+  { img: "/CasinhaRosa/img/carrot.jpg", alt: "Fatia de bolo de cenoura com cobertura", nome: "Carrotcake", preco: "do dia", txt: "Bolo de cenoura americano com nozes, especiarias e cobertura de cream cheese frosting." },
+  { img: "/CasinhaRosa/img/cupcakes.jpg", alt: "Cupcakes com cobertura rosa e cereja", nome: "Cupcakes", preco: "do dia", txt: "O doce que começou na barraquinha continua na vitrine, ao lado de empadas douradas e coxinhas." },
 ];
 
 const GELADOS = [
@@ -97,7 +97,7 @@ export default function LandingPage() {
 
       <main>
         <section id="hero">
-          <img className="ph" src="/img/hero-1600.webp" srcSet="/img/hero-900.webp 900w, /img/hero-1600.webp 1600w" sizes="100vw" alt="Mesa posta com bules floridos, xícaras e quitutes de chá da tarde" fetchPriority="high" />
+          <img className="ph" src="/CasinhaRosa/img/hero-1600.webp" srcSet="/CasinhaRosa/img/hero-900.webp 900w, /img/hero-1600.webp 1600w" sizes="100vw" alt="Mesa posta com bules floridos, xícaras e quitutes de chá da tarde" fetchPriority="high" />
           <canvas id="sprinkles" aria-hidden="true" />
           <div className="hero-in">
             <h1 id="hero-title">Casinha Rosa</h1>
@@ -291,7 +291,7 @@ export default function LandingPage() {
         <section id="feedbacks" aria-labelledby="h-fb">
           <div className="wrap fb">
             <div className="fb-photo">
-              <img src="/img/pour.jpg" alt="Chá sendo servido de um bule florido" loading="lazy" />
+              <img src="/CasinhaRosa/img/pour.jpg" alt="Chá sendo servido de um bule florido" loading="lazy" />
             </div>
             <div>
               <p className="kicker">Quem veio, conta</p>
